@@ -1,0 +1,93 @@
+:root {
+    --Inter: "Inter", sans-serif;
+    --Inter_400: 400;
+    --Inter_600: 600;
+    --Inter_700: 700;
+
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    
+    --Grey_700: hsl(0, 0%, 20%);
+    --Grey_800: hsl(0, 0%, 12%);
+    --Grey_900: hsl(0, 0%, 8%);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 90rem;
+    background-color: var(--Grey_900);
+
+    font-family: var(--Inter);
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 12px;
+    width: max-content;
+    padding: 40px;
+    background-color: var(--Grey_800);
+}
+
+.image {
+    height: auto;
+    width: 5rem;
+    border-radius: 5rem;
+}
+
+.username {
+    font-weight: var(--Inter_400);
+    font-size: 1.5rem;
+    color: var(--White);
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+
+.address {
+    font-weight: var(--Inter_600);
+    font-size: 0.8rem;
+    color: var(--Green);
+}
+
+.description {
+    color: var(--White);
+    font-size: 0.9rem;
+    margin-bottom: 1.8rem;
+}
+
+.communications {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.communications a {
+    text-decoration: none;
+    color: var(--White);
+    font-weight: var(--Inter_600);
+    border: none;
+    background-color: var(--Grey_700);
+    width: 20rem;
+    text-align: center;
+    padding: 0.7rem 0;
+    border-radius: 0.5rem;
+}
+
+.communications a:hover {
+    color: var(--Inter_700);
+    background-color: var(--Green);
+    cursor: pointer;
+}
+
+@media (max-width: 23.437rem) {
+    .box {
+        padding:20px;
+    }
+}
